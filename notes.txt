@@ -1,0 +1,12 @@
+-----create venv --------
+py/python - m venv venv
+
+
+-----activate venv-------
+Windows: venv\Scripts\activite
+
+-----install Flask-------
+pip install Flask
+
+-------Run server.py file -------
+py/python server.py
